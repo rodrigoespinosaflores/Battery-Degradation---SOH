@@ -6,6 +6,9 @@ I wanted to show I can read degradation before trying to predict it.
 Severson et al., 2019 - Batch 1 only, LFP / graphite cells.
 MIT / Stanford / Toyota Research Institute.
 
+Download the Severson dataset and place this file in `data/`:
+`2017-05-12_batchdata_updated_struct_errorcorrect.mat`
+
 I used Batch 1 only on purpose. Before predicting anything, I wanted to understand how one batch actually degrades.
 
 ## Exploring the MIT file first
