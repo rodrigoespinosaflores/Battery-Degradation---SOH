@@ -54,7 +54,10 @@ dQ/dV tells a different story: by cycle 500, the peak at 2.37 V has shrunk, show
 | File | What it does |
 | --- | --- | 
 | battery-degradation-soh.ipynb | Capacity vs cycle for b1c0, dQ/dV 10 vs 500 |
-| requirements.txt | pandas, numpy, matplotlib, h5py, Jupyter |
+| dQdV_full.png | dQ/dV full curve, cycle 10 vs 100 |
+| dQdV_zoom_peak.png | dQ/dV peak zoom, cycle 10 vs 500 |
+| soh_vs_cycle.png | Capacity / SOH vs cycle |
+| requirements.txt | pandas, numpy, matplotlib, h5py, jupyter |
 
 ## How to run
 pip install -r requirements.txt<br>
