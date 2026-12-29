@@ -1,6 +1,7 @@
 # Battery Degradation - SOH
 
-I wanted to show I can read degradation before trying to predict it.
+I wanted to show I can read degradation before trying to predict it.<br>
+SOH (State of Health) = current capacity / initial capacity. I tracked capacity vs cycle for cell b1c0, and compared its dQ/dV curve at cycle 10 vs cycle 500 to see how the peaks shift and shrink as the cell ages.
 
 ## Data
 Severson et al., 2019 - Batch 1 only, LFP / graphite cells.
