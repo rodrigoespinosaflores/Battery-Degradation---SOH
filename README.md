@@ -60,8 +60,12 @@ dQ/dV tells a different story: by cycle 500, the peak at 2.37 V has shrunk, show
 | requirements.txt | pandas, numpy, matplotlib, h5py, jupyter |
 
 ## How to run
-pip install -r requirements.txt<br>
+```bash
+pip install -r requirements.txt
 jupyter notebook battery-degradation-soh.ipynb
+```
+
+
 
 
 
